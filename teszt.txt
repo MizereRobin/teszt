@@ -1,0 +1,11 @@
+
+Windows IP Configuration
+
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . : petofi-aszod.lan
+   Link-local IPv6 Address . . . . . : fe80::d494:c420:8747:72a1%15
+   IPv4 Address. . . . . . . . . . . : 172.16.11.238
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : 172.16.0.1
